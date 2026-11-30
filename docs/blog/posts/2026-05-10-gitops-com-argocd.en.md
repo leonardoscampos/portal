@@ -12,9 +12,18 @@ tags:
   - flux
 ---
 
-# GitOps with ArgoCD: From Concept to Production
-
-GitOps is one of the most impactful paradigm shifts I've implemented in recent years. The idea is simple: **Git is the single source of truth for cluster state**. What's in the repository is what should be running. Any divergence is detected and automatically corrected.
+<div class="post-header">
+  <div class="post-meta">
+    <span class="post-cat" data-c="containers">Containers & IaC</span>
+    <span class="post-read">10 May 2026 · 6 min read</span>
+  </div>
+  <h1 class="post-title">GitOps with ArgoCD</h1>
+  <p class="post-lead">GitOps is one of the most impactful paradigm shifts I have implemented. The idea is simple: Git is the single source of truth for cluster state.</p>
+  <div class="post-author">
+    <img src="../../../assets/avatar.png" alt="Leonardo Campos">
+    <span><b>Leonardo Campos</b>Infrastructure · DevOps · SRE</span>
+  </div>
+</div>
 
 <!-- more -->
 
@@ -148,3 +157,16 @@ GitOps with ArgoCD transformed how my team operates Kubernetes. The concrete gai
 - **Fast rollback**: `git revert` in seconds
 - **Fewer human errors**: no one runs `kubectl apply` directly in production
 - **Easier onboarding**: new members understand the cluster state by looking at the repo
+
+<div class="post-footer">
+  <div class="post-tags">
+    <span class="post-tag">#gitops</span>
+    <span class="post-tag">#argocd</span>
+    <span class="post-tag">#kubernetes</span>
+    <span class="post-tag">#flux</span>
+  </div>
+  <div class="post-nav">
+    <a href="../../">&#8592; All posts</a>
+    <a href="../../../domains/iac/gitops/">GitOps reference &#8594;</a>
+  </div>
+</div>

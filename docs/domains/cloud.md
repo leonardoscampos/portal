@@ -11,12 +11,12 @@ description: Padrões de arquitetura multi-cloud, serviços principais e cadeias
     <h1 class="dph-title">Infraestrutura Cloud</h1>
     <p class="dph-desc">Arquiteturas multi-cloud, VPCs, IAM, auto-scaling e governança de custos para workloads de produção. Expertise profunda nos quatro principais provedores, com foco em automação, segurança e confiabilidade.</p>
     <div class="dph-badges">
-      <a href="aws/overview/" class="tech-badge">AWS</a>
-      <a href="azure/overview/" class="tech-badge">Azure</a>
-      <a href="gcp/overview/" class="tech-badge">GCP</a>
-      <a href="oci/overview/" class="tech-badge">OCI</a>
-      <a href="iac/terraform/" class="tech-badge">Terraform</a>
-      <a href="containers/kubernetes/" class="tech-badge">Kubernetes</a>
+      <a href="../aws/" class="tech-badge">AWS</a>
+      <a href="../azure/" class="tech-badge">Azure</a>
+      <a href="../gcp/" class="tech-badge">GCP</a>
+      <a href="../oci/" class="tech-badge">OCI</a>
+      <a href="../iac/terraform/" class="tech-badge">Terraform</a>
+      <a href="../containers/kubernetes/" class="tech-badge">Kubernetes</a>
     </div>
   </div>
   <div class="dph-right">

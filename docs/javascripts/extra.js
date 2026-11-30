@@ -17,18 +17,8 @@ function initTypingAnimation() {
   if (!taglineEl) return;
 
   const isEN = window.location.pathname.includes('/en/');
+  // ATENCAO: isEN verdadeiro => frases em INGLES. Ja esteve invertido.
   const phrases = isEN ? [
-    'Automatizando tudo.',
-    'Construindo pipelines resilientes.',
-    'Infraestrutura como Código, sempre.',
-    'Containers em escala, todo dia.',
-    'Segurança desde o início.',
-    'Mentalidade de observabilidade.',
-    'CI/CD que nunca para.',
-    'Cloud-native por padrão.',
-    'Deploys orientados a GitOps.',
-    'Seis domínios. Um portal.',
-  ] : [
     'Automating everything.',
     'Building resilient pipelines.',
     'Infrastructure as Code, always.',
@@ -39,7 +29,18 @@ function initTypingAnimation() {
     'Cloud-native by default.',
     'GitOps-driven deployments.',
     'Six domains. One portal.',
-  ];
+  ] : [
+    'Automatizando tudo.',
+    'Construindo pipelines resilientes.',
+    'Infraestrutura como Código, sempre.',
+    'Containers em escala, todo dia.',
+    'Segurança desde o início.',
+    'Mentalidade de observabilidade.',
+    'CI/CD que nunca para.',
+    'Cloud-native por padrão.',
+    'Deploys orientados a GitOps.',
+    'Seis domínios. Um portal.',
+    ];
 
   const TYPE_SPEED   = 55;   // ms per character when typing
   const DELETE_SPEED = 30;   // ms per character when deleting

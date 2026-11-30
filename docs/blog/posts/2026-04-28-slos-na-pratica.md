@@ -11,9 +11,18 @@ tags:
   - monitoramento
 ---
 
-# SLOs na Prática: Pare de Monitorar Métricas, Comece a Monitorar Confiabilidade
-
-A maioria dos times monitora tudo: CPU, memória, latência p99, taxa de erros, disco... e ainda assim descobre problemas pela reclamação do usuário. O problema não é falta de métricas — é falta de foco. SLOs (Service Level Objectives) resolvem isso.
+<div class="post-header">
+  <div class="post-meta">
+    <span class="post-cat" data-c="observability">Observabilidade</span>
+    <span class="post-read">28 abr 2026 · 6 min de leitura</span>
+  </div>
+  <h1 class="post-title">SLOs na Prática</h1>
+  <p class="post-lead">A maioria dos times monitora tudo — CPU, memória, p99, disco — e ainda descobre problema pela reclamação do usuário. O problema não é falta de métrica, é falta de foco.</p>
+  <div class="post-author">
+    <img src="../../../assets/avatar.png" alt="Leonardo Campos">
+    <span><b>Leonardo Campos</b>Infraestrutura · DevOps · SRE</span>
+  </div>
+</div>
 
 <!-- more -->
 
@@ -132,3 +141,16 @@ Um bom dashboard de SLO deve mostrar:
 SLOs mudaram como meu time se comunica com stakeholders. Em vez de "o sistema está lento", dizemos "consumimos 40% do nosso error budget este mês — precisamos decidir: deployamos a feature nova ou priorizamos confiabilidade?".
 
 Isso torna a conversa sobre confiabilidade objetiva e orientada a dados. Experimente começar com um serviço crítico, definir um SLO simples de disponibilidade e medir por 30 dias. O resultado vai surpreender.
+
+<div class="post-footer">
+  <div class="post-tags">
+    <span class="post-tag">#slo</span>
+    <span class="post-tag">#sre</span>
+    <span class="post-tag">#prometheus</span>
+    <span class="post-tag">#monitoramento</span>
+  </div>
+  <div class="post-nav">
+    <a href="../../">&#8592; Todos os posts</a>
+    <a href="../../../domains/monitoring/">Referência de Observabilidade &#8594;</a>
+  </div>
+</div>

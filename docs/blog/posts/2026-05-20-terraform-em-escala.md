@@ -11,9 +11,18 @@ tags:
   - boas-práticas
 ---
 
-# Terraform em Escala: Lições de Produção
-
-Depois de gerenciar infraestrutura Terraform em múltiplos times e provedores cloud, aprendi que a maioria dos problemas não vem do código HCL — vem da **organização**. Neste post, compartilho os padrões que funcionaram em produção.
+<div class="post-header">
+  <div class="post-meta">
+    <span class="post-cat" data-c="iac">IaC</span>
+    <span class="post-read">20 mai 2026 · 5 min de leitura</span>
+  </div>
+  <h1 class="post-title">Terraform em Escala</h1>
+  <p class="post-lead">Depois de gerenciar Terraform em múltiplos times e provedores, aprendi que a maioria dos problemas não vem do HCL — vem da organização.</p>
+  <div class="post-author">
+    <img src="../../../assets/avatar.png" alt="Leonardo Campos">
+    <span><b>Leonardo Campos</b>Infraestrutura · DevOps · SRE</span>
+  </div>
+</div>
 
 <!-- more -->
 
@@ -124,3 +133,16 @@ Terraform em escala é um problema de engenharia de software, não de sintaxe HC
 - **CI/CD** que automatiza o plan mas exige aprovação para o apply em produção
 
 Esses padrões economizaram horas de incidentes e tornaram onboarding de novos membros muito mais rápido.
+
+<div class="post-footer">
+  <div class="post-tags">
+    <span class="post-tag">#terraform</span>
+    <span class="post-tag">#aws</span>
+    <span class="post-tag">#multi-cloud</span>
+    <span class="post-tag">#boas-práticas</span>
+  </div>
+  <div class="post-nav">
+    <a href="../../">&#8592; Todos os posts</a>
+    <a href="../../../domains/iac/terraform/">Referência de Terraform &#8594;</a>
+  </div>
+</div>

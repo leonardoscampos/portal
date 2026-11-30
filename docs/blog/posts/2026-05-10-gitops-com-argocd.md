@@ -12,9 +12,18 @@ tags:
   - flux
 ---
 
-# GitOps com ArgoCD: Do Conceito à Produção
-
-GitOps é uma das mudanças de paradigma mais impactantes que implementei nos últimos anos. A ideia é simples: **Git é a única fonte de verdade para o estado do cluster**. O que está no repositório é o que deve estar rodando. Qualquer divergência é detectada e corrigida automaticamente.
+<div class="post-header">
+  <div class="post-meta">
+    <span class="post-cat" data-c="containers">Containers & IaC</span>
+    <span class="post-read">10 mai 2026 · 6 min de leitura</span>
+  </div>
+  <h1 class="post-title">GitOps com ArgoCD</h1>
+  <p class="post-lead">GitOps é uma das mudanças de paradigma mais impactantes que implementei. A ideia é simples: o Git é a única fonte de verdade para o estado do cluster.</p>
+  <div class="post-author">
+    <img src="../../../assets/avatar.png" alt="Leonardo Campos">
+    <span><b>Leonardo Campos</b>Infraestrutura · DevOps · SRE</span>
+  </div>
+</div>
 
 <!-- more -->
 
@@ -150,3 +159,16 @@ GitOps com ArgoCD transformou como meu time opera Kubernetes. Os ganhos concreto
 - **Onboarding mais fácil**: novos membros entendem o estado do cluster olhando o repo
 
 O investimento inicial na estrutura de repositórios e nos manifestos paga dividendos desde o primeiro incidente que você precisa resolver rapidamente.
+
+<div class="post-footer">
+  <div class="post-tags">
+    <span class="post-tag">#gitops</span>
+    <span class="post-tag">#argocd</span>
+    <span class="post-tag">#kubernetes</span>
+    <span class="post-tag">#flux</span>
+  </div>
+  <div class="post-nav">
+    <a href="../../">&#8592; Todos os posts</a>
+    <a href="../../../domains/iac/gitops/">Referência de GitOps &#8594;</a>
+  </div>
+</div>
