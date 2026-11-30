@@ -11,12 +11,12 @@ description: Multi-cloud architecture patterns, key services and DevOps toolchai
     <h1 class="dph-title">Cloud Infrastructure</h1>
     <p class="dph-desc">Multi-cloud architectures, VPCs, IAM, auto-scaling and cost governance for production workloads. Deep expertise across the four major providers, with a focus on automation, security and reliability.</p>
     <div class="dph-badges">
-      <a href="aws/overview/" class="tech-badge">AWS</a>
-      <a href="azure/overview/" class="tech-badge">Azure</a>
-      <a href="gcp/overview/" class="tech-badge">GCP</a>
-      <a href="oci/overview/" class="tech-badge">OCI</a>
-      <a href="iac/terraform/" class="tech-badge">Terraform</a>
-      <a href="containers/kubernetes/" class="tech-badge">Kubernetes</a>
+      <a href="../aws/" class="tech-badge">AWS</a>
+      <a href="../azure/" class="tech-badge">Azure</a>
+      <a href="../gcp/" class="tech-badge">GCP</a>
+      <a href="../oci/" class="tech-badge">OCI</a>
+      <a href="../iac/terraform/" class="tech-badge">Terraform</a>
+      <a href="../containers/kubernetes/" class="tech-badge">Kubernetes</a>
     </div>
   </div>
   <div class="dph-right">

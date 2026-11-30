@@ -1,17 +1,41 @@
 name: Deploy MkDocs
+
 on:
   push:
     branches:
       - main
+  pull_request:
+
 permissions:
   contents: write
+
 jobs:
-  deploy:
+  verificar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: 3.x
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Bloquear rascunho
+        run: ./scripts/check-drafts.sh
+
+      - name: Build estrito
+        run: mkdocs build --strict --site-dir site
+
+      - name: Links internos quebrados
+        run: python3 scripts/check-links.py site
+
+  deploy:
+    needs: verificar
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: mkdocs gh-deploy --force

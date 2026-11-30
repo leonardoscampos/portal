@@ -17,5 +17,20 @@
   <meta name="theme-color" content="#06101e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {# ── Open Graph / Twitter: sem isso o preview no LinkedIn sai em branco ── #}
+  {% set og_title = page.meta.title if page.meta and page.meta.title else (page.title if page.title and not page.is_homepage else "Leonardo Campos — DevOps Engineer Specialist") %}
+  {% set og_desc = page.meta.description if page.meta and page.meta.description else config.site_description %}
+  <meta property="og:type" content="{% if page.is_homepage %}website{% else %}article{% endif %}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ og_title }}">
+  <meta property="og:description" content="{{ og_desc }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/avatar.png">
+  <meta property="og:image:alt" content="Leonardo Campos">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ og_title }}">
+  <meta name="twitter:description" content="{{ og_desc }}">
+  <meta name="twitter:image" content="{{ config.site_url }}assets/avatar.png">
+
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 {% endblock %}

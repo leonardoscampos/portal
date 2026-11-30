@@ -33,4 +33,14 @@ Walkthroughs passo a passo que levam você do ambiente local até deploys em pro
 
     [:octicons-arrow-right-24: Ir para o tutorial](prometheus-grafana.md)
 
+-   :material-robot-outline: **[Servidor MCP para Troubleshooting](mcp-troubleshooting-server.md)**
+
+    ---
+
+    `Avançado` &nbsp;·&nbsp; `#mcp` `#ai` `#kubernetes` `#python`
+
+    Construa um servidor MCP em Python que expõe diagnóstico de Kubernetes a um agente — autenticação em tempo constante, RBAC de menor privilégio e deploy em cluster.
+
+    [:octicons-arrow-right-24: Começar o tutorial](mcp-troubleshooting-server.md)
+
 </div>

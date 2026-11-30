@@ -53,7 +53,82 @@
 .am-avatar--fallback .am-avatar-initials { opacity: 1; }
 .am-avatar--fallback .am-avatar-photo { display: none; }
 
-.am-hero-body { flex: 1; }
+.am-hero-body { flex: 1; min-width: 0; }
+
+/* ── Hero badge cluster (inline, between title and links) ── */
+.am-hero-badges {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.am-hero-badge-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.05);
+  padding: 0.3rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: border-color 0.2s, transform 0.2s, background 0.2s;
+  display: block;
+}
+
+/* Fallback textual quando a imagem do Credly nao carrega (mesmo padrao do avatar) */
+.am-hero-badge { position: relative; display: block; line-height: 0; }
+.am-hero-badge-fallback { display: none; }
+.am-hero-badge--fallback .am-hero-badge-img { display: none; }
+.am-hero-badge--fallback .am-hero-badge-fallback {
+  display: flex; align-items: center; justify-content: center;
+  width: 48px; height: 48px;
+  border-radius: 8px;
+  background: rgba(0,212,196,0.08);
+  border: 1px solid rgba(0,212,196,0.30);
+  color: var(--p-teal, #00d4c4);
+  font-family: var(--p-mono, monospace);
+  font-size: 0.8rem; font-weight: 700; line-height: 1;
+}
+
+.am-hero-badges a:hover .am-hero-badge-img {
+  border-color: rgba(0,212,196,0.4);
+  background: rgba(0,212,196,0.08);
+  transform: translateY(-2px);
+}
+
+/* Tooltip on badge hover */
+.am-hero-badges a[data-tooltip] {
+  position: relative;
+}
+
+.am-hero-badges a[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) scale(0.92);
+  background: rgba(8, 20, 40, 0.97);
+  border: 1px solid rgba(0,212,196,0.25);
+  border-radius: 7px;
+  padding: 0.45rem 0.75rem;
+  font-family: var(--p-mono, monospace);
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.85);
+  white-space: pre;
+  line-height: 1.6;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s, transform 0.15s;
+  z-index: 100;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+.am-hero-badges a[data-tooltip]:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
 
 .am-eyebrow {
   font-family: var(--p-mono, monospace);
@@ -211,9 +286,17 @@
 /* ── Two-column layout ── */
 .am-layout {
   display: grid;
-  grid-template-columns: 1fr 1.6fr;
+  grid-template-columns: 1fr 1.8fr;
   gap: 1.5rem;
   margin: 0 0 2rem;
+  align-items: start;
+}
+
+/* Column wrapper — replaces anonymous divs, handles spacing between panels */
+.am-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
 /* ── Panel card ── */
@@ -324,6 +407,22 @@
   color: #00d4c4;
 }
 
+/* ── Summary panel (full-width above layout) ── */
+.am-summary-panel {
+  margin: 1.5rem 0;
+}
+
+.am-summary-panel .am-bio {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.6);
+}
+
+/* Termos-ancora do resumo: destaque sem peso extra de fonte */
+.am-summary-panel .am-bio strong {
+  color: rgba(255,255,255,0.88);
+  font-weight: 600;
+}
+
 /* ── Bio text ── */
 .am-bio {
   font-family: var(--p-font, sans-serif);
@@ -415,9 +514,155 @@
   gap: 0.3rem;
 }
 
+/* ── Certifications ── */
+.am-certifications-panel {
+  margin-top: 0;
+}
+
+.am-section {
+  margin-top: 1.5rem;
+}
+
+.am-cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.am-cert-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.1rem 1.3rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  text-decoration: none !important;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+}
+
+.am-cert-card:hover {
+  border-color: rgba(0,212,196,0.35);
+  background: rgba(0,212,196,0.05);
+  transform: translateY(-2px);
+}
+
+.am-cert-badge-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
+  background: rgba(255,255,255,0.06);
+  padding: 0.4rem;
+}
+
+.am-cert-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.am-cert-title {
+  font-family: var(--p-font, sans-serif);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.82);
+  line-height: 1.35;
+}
+
+.am-cert-org {
+  font-family: var(--p-mono, monospace);
+  font-size: 0.62rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(255,255,255,0.3);
+}
+
+.am-cert-verify {
+  font-family: var(--p-mono, monospace);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--p-teal, #00d4c4);
+  margin-top: 0.2rem;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.am-cert-card:hover .am-cert-verify {
+  opacity: 1;
+}
+
 /* ── Responsive ── */
 @media (max-width: 860px) {
   .am-layout { grid-template-columns: 1fr; }
   .am-stats { flex-wrap: wrap; }
   .am-hero { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
+  .am-hero-badges { display: none; }
+}
+
+/* ── "O Que Construo": arquetipos de projeto (sem link para repo privado) ── */
+.am-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.3rem;
+}
+
+.am-project {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--p-border, rgba(255,255,255,0.07));
+  border-left: 2px solid var(--p-teal, #00d4c4);
+  border-radius: 8px;
+  background: rgba(255,255,255,0.016);
+  transition: border-color 0.22s, background 0.22s;
+}
+
+.am-project:hover {
+  border-color: rgba(0,212,196,0.28);
+  border-left-color: var(--p-teal, #00d4c4);
+  background: rgba(0,212,196,0.04);
+}
+
+.am-project-title {
+  font-family: var(--p-font, sans-serif);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.35;
+}
+
+.am-project-desc {
+  font-family: var(--p-font, sans-serif);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.52);
+  margin: 0;
+}
+
+.am-project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: auto;
+  padding-top: 0.3rem;
+}
+
+.am-projects-note {
+  font-family: var(--p-font, sans-serif);
+  font-size: 0.76rem;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.47);
+  margin: 1rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--p-border, rgba(255,255,255,0.07));
+}
+
+@media (max-width: 600px) {
+  .am-projects { grid-template-columns: 1fr; }
 }

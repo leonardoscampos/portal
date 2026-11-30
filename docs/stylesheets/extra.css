@@ -1222,6 +1222,7 @@ a.tech-badge {
 .domain-card[data-domain="containers"] { border-left-color: #2496ed; }
 .domain-card[data-domain="monitoring"] { border-left-color: #e6522c; }
 .domain-card[data-domain="security"]   { border-left-color: #4ade80; }
+.domain-card[data-domain="ai"]         { border-left-color: #e879f9; }
 
 /* Hover border matches domain accent */
 .domain-card[data-domain="cloud"]:hover      { border-color: rgba(255,153,0,0.55); }
@@ -1230,6 +1231,7 @@ a.tech-badge {
 .domain-card[data-domain="containers"]:hover { border-color: rgba(36,150,237,0.55); }
 .domain-card[data-domain="monitoring"]:hover { border-color: rgba(230,82,44,0.55); }
 .domain-card[data-domain="security"]:hover   { border-color: rgba(74,222,128,0.55); }
+.domain-card[data-domain="ai"]:hover         { border-color: rgba(232,121,249,0.55); }
 
 .domain-card-top {
   display: flex;
@@ -1239,11 +1241,23 @@ a.tech-badge {
 }
 
 .domain-icon {
-  font-size: 1.5rem;
-  line-height: 1;
+  line-height: 0;
   flex-shrink: 0;
   margin-top: 0.1rem;
+  color: var(--p-text-muted);
+  transition: color 0.22s;
 }
+.domain-icon .di-svg,
+.snc-icon .di-svg { display: block; }
+
+/* Icone herda o acento do dominio (mesmo tom da borda esquerda do card) */
+.domain-card[data-domain="cloud"]      .domain-icon { color: #ff9900; }
+.domain-card[data-domain="iac"]        .domain-icon { color: #a06ee0; }
+.domain-card[data-domain="cicd"]       .domain-icon { color: #f05133; }
+.domain-card[data-domain="containers"] .domain-icon { color: #2496ed; }
+.domain-card[data-domain="monitoring"] .domain-icon { color: #e6522c; }
+.domain-card[data-domain="security"]   .domain-icon { color: #4ade80; }
+.domain-card[data-domain="ai"]         .domain-icon { color: #e879f9; }
 
 .domain-meta {
   display: flex;
@@ -1269,7 +1283,7 @@ a.tech-badge {
 .domain-desc {
   font-family: var(--p-font);
   font-size: 0.77rem;
-  color: rgba(255,255,255,0.38);
+  color: rgba(255,255,255,0.46);
   line-height: 1.65;
   margin: 0 0 0.9rem;
   flex: 1;
@@ -1329,7 +1343,7 @@ a.tech-badge {
 }
 
 .snc-icon {
-  font-size: 1.6rem;
+  color: var(--p-teal);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1357,7 +1371,7 @@ a.tech-badge {
 .snc-desc {
   font-family: var(--p-font);
   font-size: 0.75rem;
-  color: rgba(255,255,255,0.32);
+  color: rgba(255,255,255,0.46);
   line-height: 1.55;
 }
 
@@ -1461,7 +1475,7 @@ a.tech-badge {
 .latest-excerpt {
   font-family: var(--p-font);
   font-size: 0.77rem;
-  color: rgba(255,255,255,0.32);
+  color: rgba(255,255,255,0.46);
   line-height: 1.65;
   margin: 0 0 1.1rem;
   flex: 1;
@@ -1520,6 +1534,7 @@ a.tech-badge {
 .domain-page-hero[data-domain="containers"] { --dph-accent: #2496ed; }
 .domain-page-hero[data-domain="monitoring"] { --dph-accent: #e6522c; }
 .domain-page-hero[data-domain="security"]   { --dph-accent: #4ade80; }
+.domain-page-hero[data-domain="ai"]         { --dph-accent: #e879f9; }
 
 /* Top accent bar */
 .domain-page-hero::before {

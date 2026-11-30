@@ -11,9 +11,18 @@ tags:
   - best-practices
 ---
 
-# Terraform at Scale: Production Lessons
-
-After managing Terraform infrastructure across multiple teams and cloud providers, I've learned that most problems don't come from HCL code — they come from **organisation**. In this post, I share the patterns that have worked in production.
+<div class="post-header">
+  <div class="post-meta">
+    <span class="post-cat" data-c="iac">IaC</span>
+    <span class="post-read">20 May 2026 · 5 min read</span>
+  </div>
+  <h1 class="post-title">Terraform at Scale</h1>
+  <p class="post-lead">After managing Terraform across multiple teams and providers, I learned that most problems do not come from HCL — they come from organization.</p>
+  <div class="post-author">
+    <img src="../../../assets/avatar.png" alt="Leonardo Campos">
+    <span><b>Leonardo Campos</b>Infrastructure · DevOps · SRE</span>
+  </div>
+</div>
 
 <!-- more -->
 
@@ -124,3 +133,16 @@ Terraform at scale is a software engineering problem, not an HCL syntax problem.
 - **CI/CD** that automates the plan but requires approval for apply in production
 
 These patterns have saved hours of incidents and made onboarding new team members much faster.
+
+<div class="post-footer">
+  <div class="post-tags">
+    <span class="post-tag">#terraform</span>
+    <span class="post-tag">#aws</span>
+    <span class="post-tag">#multi-cloud</span>
+    <span class="post-tag">#best-practices</span>
+  </div>
+  <div class="post-nav">
+    <a href="../../">&#8592; All posts</a>
+    <a href="../../../domains/iac/terraform/">Terraform reference &#8594;</a>
+  </div>
+</div>

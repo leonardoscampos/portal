@@ -1,1 +1,6 @@
 site/
+.DS_Store
+
+# Exports pessoais (LinkedIn, curriculo) — contem telefone/e-mail, nunca versionar
+Profile*.pdf
+*.resume.pdf

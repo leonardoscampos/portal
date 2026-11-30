@@ -11,9 +11,18 @@ tags:
   - monitoring
 ---
 
-# SLOs in Practice: Stop Monitoring Metrics, Start Monitoring Reliability
-
-Most teams monitor everything: CPU, memory, p99 latency, error rate, disk... and still find out about problems from user complaints. The issue isn't a lack of metrics — it's a lack of focus. SLOs (Service Level Objectives) fix that.
+<div class="post-header">
+  <div class="post-meta">
+    <span class="post-cat" data-c="observability">Observability</span>
+    <span class="post-read">28 Apr 2026 · 6 min read</span>
+  </div>
+  <h1 class="post-title">SLOs in Practice</h1>
+  <p class="post-lead">Most teams monitor everything — CPU, memory, p99, disk — and still find out about problems from user complaints. The problem is not a lack of metrics, it is a lack of focus.</p>
+  <div class="post-author">
+    <img src="../../../assets/avatar.png" alt="Leonardo Campos">
+    <span><b>Leonardo Campos</b>Infrastructure · DevOps · SRE</span>
+  </div>
+</div>
 
 <!-- more -->
 
@@ -132,3 +141,16 @@ A good SLO dashboard should show:
 SLOs changed how my team communicates with stakeholders. Instead of "the system is slow", we say "we consumed 40% of our error budget this month — we need to decide: do we ship the new feature or prioritise reliability?".
 
 This makes conversations about reliability objective and data-driven. Try starting with one critical service, defining a simple availability SLO, and measuring for 30 days. The result will surprise you.
+
+<div class="post-footer">
+  <div class="post-tags">
+    <span class="post-tag">#slo</span>
+    <span class="post-tag">#sre</span>
+    <span class="post-tag">#prometheus</span>
+    <span class="post-tag">#monitoring</span>
+  </div>
+  <div class="post-nav">
+    <a href="../../">&#8592; All posts</a>
+    <a href="../../../domains/monitoring/">Observability reference &#8594;</a>
+  </div>
+</div>
